@@ -5,6 +5,8 @@
 - 安卓：下载 [drug-index.apk](https://github.com/3191725106-bit/drug-index/raw/main/drug-index.apk) 安装
 - 苹果：打开网页版 https://3191725106-bit.github.io/drug-index/ ，Safari 点分享 → 添加到主屏幕
 
+> 浏览器打不开链接？可以用 QQ 扫一扫打开，或者换个浏览器再试。
+
 ## 请作者喝杯奶茶（自愿）
 
 工具免费使用。如果它帮到了你复习，可以自愿打赏支持一下，多少都感谢；不打赏也完全不影响使用。
