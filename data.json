@@ -1981,6 +1981,6 @@
    "tags": []
   }
  ],
- "appVersion": "2.32",
- "updateNotes": "新增更新提示：有新版本时打开App会提醒，一键下载覆盖安装，笔记不丢。"
+ "appVersion": "2.33",
+ "updateNotes": "打赏只保留微信收款码，撤下支付宝收款码。"
 }
