@@ -58,7 +58,7 @@ mark{background:#ffe58a;padding:0 1px;border-radius:2px}
 <div class="hint">输入任意字即可模糊搜索；点下方大类可筛选。共 <span id="total"></span> 个药，离线可用。</div>
 </header>
 <div id="updBar"><div id="updText"></div><div id="updBtns"><button id="updNow">立即更新</button><button id="updLater">以后再说</button></div></div>
-<div class="toolbar"><button id="addBtn">＋ 新增药物</button><button id="exportBtn" class="ghost">导出我的笔记</button><button id="importBtn" class="ghost">导入笔记</button><button id="helpBtn" class="ghost">使用说明</button><button id="restoreBtn" class="ghost">恢复已删除的药</button><button id="logBtn" class="ghost">修改日志</button></div>
+<div class="toolbar"><button id="addBtn">＋ 新增药物</button><button id="batchBtn" class="ghost">批量导入</button><button id="exportBtn" class="ghost">导出我的笔记</button><button id="importBtn" class="ghost">导入笔记</button><button id="helpBtn" class="ghost">使用说明</button><button id="restoreBtn" class="ghost">恢复已删除的药</button><button id="logBtn" class="ghost">修改日志</button></div>
 <div id="chips"></div>
 <div id="count"></div>
 <main id="list"></main>
@@ -93,7 +93,7 @@ mark{background:#ffe58a;padding:0 1px;border-radius:2px}
 <div id="askMask" style="display:none;position:fixed;inset:0;background:rgba(15,25,40,.55);z-index:70;padding:18px"><div style="background:#fff;border-radius:14px;max-width:420px;margin:30vh auto;padding:20px;font-size:15.5px;line-height:1.6"><p id="askText" style="margin:0"></p><div class="sheetbtns"><button id="askCancel">取消</button><button id="askOk" class="save">确定</button></div></div></div>
 <div id="logMask" style="display:none;position:fixed;inset:0;background:rgba(15,25,40,.55);z-index:60;padding:18px"><div id="logSheet" style="background:#fff;border-radius:14px;max-width:560px;margin:4vh auto;padding:20px;max-height:88vh;overflow:auto;font-size:15px;line-height:1.65">
 <h2 style="margin:0 0 8px;font-size:18px">修改日志</h2>
-<h3 style="margin:14px 0 4px;color:#1f3a5f">2.34版（当前）</h3><p style="margin:4px 0">使用说明下载安装里补充：浏览器打不开链接时可用QQ扫一扫，或换个浏览器。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.33版</h3><p style="margin:4px 0">打赏只保留微信收款码，撤下支付宝收款码。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.32版</h3><p style="margin:4px 0">新增更新提示：App有新版本时，打开会在顶部提醒，点“立即更新”下载覆盖安装，笔记不丢；点“以后再说”这个版本不再提示。苹果网页版提示时刷新页面即是新版。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.31版</h3><p style="margin:4px 0">使用说明最后新增自愿打赏（微信/支付宝）。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.30版</h3><p style="margin:4px 0">新增苹果手机网页版，使用说明里写了打开和添加到主屏幕的方法。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.2版</h3><p style="margin:4px 0">使用说明新增下载方法，安装包放到云端仓库，分享链接即可下载。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.1版</h3><p style="margin:4px 0">在线更新地址切换到新仓库。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.0版</h3><p style="margin:4px 0">新增“对比”：点任意药卡片的对比按钮，弹出同大类和同治疾病的药物，方便对比记忆。新增在线数据更新：以后改简介、加药、纠错只更新云端数据，打开App自动同步，不用重装；没网时用上次同步的数据。</p>
+<h3 style="margin:14px 0 4px;color:#1f3a5f">2.35版（当前）</h3><p style="margin:4px 0">新增批量导入：选PPT/Word文件或粘贴药名列表，自动识别药名、按后缀猜大类，已收录的自动标出避免重复，核对后一键导入。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.34版</h3><p style="margin:4px 0">使用说明下载安装里补充：浏览器打不开链接时可用QQ扫一扫，或换个浏览器。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.33版</h3><p style="margin:4px 0">打赏只保留微信收款码，撤下支付宝收款码。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.32版</h3><p style="margin:4px 0">新增更新提示：App有新版本时，打开会在顶部提醒，点“立即更新”下载覆盖安装，笔记不丢；点“以后再说”这个版本不再提示。苹果网页版提示时刷新页面即是新版。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.31版</h3><p style="margin:4px 0">使用说明最后新增自愿打赏（微信/支付宝）。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.30版</h3><p style="margin:4px 0">新增苹果手机网页版，使用说明里写了打开和添加到主屏幕的方法。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.2版</h3><p style="margin:4px 0">使用说明新增下载方法，安装包放到云端仓库，分享链接即可下载。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.1版</h3><p style="margin:4px 0">在线更新地址切换到新仓库。</p><h3 style="margin:14px 0 4px;color:#1f3a5f">2.0版</h3><p style="margin:4px 0">新增“对比”：点任意药卡片的对比按钮，弹出同大类和同治疾病的药物，方便对比记忆。新增在线数据更新：以后改简介、加药、纠错只更新云端数据，打开App自动同步，不用重装；没网时用上次同步的数据。</p>
 <h3 style="margin:14px 0 4px;color:#1f3a5f">1.9版</h3><p style="margin:4px 0">逐条核查247个药，修正分类与简介中的错误（如卡托普利误标ARB、氯沙坦误标ACEI、莫沙必利误标止吐药、阿托伐他汀和瑞舒伐他汀不必晚间服、丙戊酸钠孕妇禁用、决奈达隆禁用于永久性房颤）；修复“修改日志”按钮点了没反应的问题。</p>
 <h3 style="margin:14px 0 4px;color:#1f3a5f">1.8版</h3><p style="margin:4px 0">247个药的简介改写成完整句子（机制、用途、注意点）；简介可修改，改错了点“删除笔记”恢复原样。</p>
 <h3 style="margin:14px 0 4px;color:#1f3a5f">1.7版</h3><p style="margin:4px 0">新增药物属于新大类时，新大类会出现在可滑动的大类栏最前面；新增“修改日志”。</p>
@@ -110,6 +110,16 @@ mark{background:#ffe58a;padding:0 1px;border-radius:2px}
 <h2 id="cmpTitle" style="margin:0 0 6px;font-size:18px"></h2>
 <div id="cmpBody"></div>
 <button id="cmpClose" style="width:100%;margin-top:16px;border:0;border-radius:10px;padding:12px;font-size:15.5px;background:#1f3a5f;color:#fff;cursor:pointer">关闭</button>
+</div></div>
+<div id="batchMask" style="display:none;position:fixed;inset:0;background:rgba(15,25,40,.55);z-index:66;padding:14px;overflow:auto"><div style="background:#fff;border-radius:14px;max-width:640px;margin:24px auto;padding:18px">
+<h2 style="margin:0 0 8px;font-size:18px">批量导入药物</h2>
+<p style="margin:0 0 10px;color:#5b6b7c;font-size:14px;line-height:1.6">选择老师的 PPT（.pptx）或 Word（.docx）文件，自动识别里面的药名并按后缀猜大类；也可以把药名逐行粘贴进来（每行一个，或写成“药名，大类，简介”）。已收录、已新增的药会自动标出并默认不勾，避免重复；导入前可以改药名和大类。</p>
+<input type="file" id="batchFile" accept=".pptx,.docx,.txt,.md" style="width:100%;margin-bottom:10px">
+<textarea id="batchText" rows="4" placeholder="或在这里粘贴药名列表，每行一个" style="width:100%;padding:10px;border:1px solid #d5dde6;border-radius:10px;font-size:15px"></textarea>
+<button id="batchParse" style="width:100%;margin-top:10px;border:0;border-radius:10px;padding:12px;font-size:15.5px;background:#1f3a5f;color:#fff;cursor:pointer">识别药物</button>
+<div id="batchList"></div>
+<button id="batchConfirm" style="display:none;width:100%;margin-top:14px;border:0;border-radius:10px;padding:12px;font-size:15.5px;background:#1a7f37;color:#fff;cursor:pointer">确认导入勾选的药</button>
+<button id="batchClose" style="width:100%;margin-top:10px;border:1px solid #c6d2e0;border-radius:10px;padding:12px;font-size:15.5px;background:#fff;color:#1f3a5f;cursor:pointer">关闭</button>
 </div></div>
 <input type="file" id="importFile" accept=".json,application/json" style="display:none">
 <script>
@@ -352,6 +362,130 @@ document.getElementById('helpBtn').onclick=()=>{helpMask.style.display='block'};
 document.getElementById('helpClose').onclick=()=>{helpMask.style.display='none';try{localStorage.setItem('drugindex_help_seen','1')}catch(e){}};
 helpMask.addEventListener('click',e=>{if(e.target===helpMask)helpMask.style.display='none'});
 try{if(!localStorage.getItem('drugindex_help_seen'))helpMask.style.display='block'}catch(e){}
+// ===== 批量导入药物（PPT/Word/文本识别）=====
+const SUFFIX_CLS=[['洛尔','β受体阻断药'],['普利','血管紧张素转换酶抑制药（ACEI）'],['沙坦','血管紧张素Ⅱ受体阻断药（ARB）'],['地平','钙通道阻滞药'],['他汀','他汀类调脂药'],['贝特','贝特类调脂药'],['拉唑','质子泵抑制药（PPI）'],['替丁','H2受体阻断药'],['司琼','5-HT3受体阻断药（止吐药）'],['沙星','喹诺酮类抗菌药'],['西林','青霉素类抗生素'],['培南','碳青霉烯类抗生素'],['康唑','唑类抗真菌药'],['芬净','棘白菌素类抗真菌药'],['昔布','选择性COX-2抑制药'],['洛芬','非甾体抗炎药'],['昔康','非甾体抗炎药'],['溴铵','抗胆碱药'],['特罗','β2受体激动药'],['格列','降糖药（请核对具体类别）'],['列汀','DPP-4抑制药'],['列净','SGLT-2抑制药'],['鲁司特','白三烯受体阻断药'],['曲坦','5-HT1受体激动药（抗偏头痛）'],['普坦','抗偏头痛药'],['西泮','苯二氮䓬类镇静催眠药'],['唑仑','苯二氮䓬类镇静催眠药'],['巴比妥','巴比妥类镇静催眠药'],['环素','四环素类抗生素'],['霉素','抗生素（请核对具体类别）'],['硝唑','硝基咪唑类抗菌药'],['韦','抗病毒药'],['松','糖皮质激素类'],['奈德','糖皮质激素类'],['米松','糖皮质激素类'],['龙','糖皮质激素类'],['塞米','利尿药'],['噻嗪','噻嗪类利尿药'],['普唑嗪','α1受体阻断药'],['唑嗪','α1受体阻断药'],['地尔','血管扩张药'],['屈嗪','血管扩张药'],['胺碘酮','抗心律失常药'],['帕胺','利尿药'],['布他','抗心力衰竭药']];
+function guessCls(name){
+if(name.startsWith('头孢'))return '头孢菌素类抗生素';
+for(const [suf,cls] of SUFFIX_CLS){if(name.endsWith(suf))return cls}
+return '待分类';
+}
+const DRUG_RE=/[一-鿿]{2,8}?(?:洛尔|普利|沙坦|地平|他汀|贝特|拉唑|替丁|司琼|沙星|西林|培南|康唑|芬净|昔布|洛芬|昔康|溴铵|特罗|格列[一-鿿]{1,3}|列汀|列净|鲁司特|曲坦|西泮|唑仑|环素|霉素|硝唑|噻嗪|唑嗪|地尔|屈嗪|帕胺)/g;
+const HEAD_RE=/头孢[一-鿿]{1,4}/g;
+let batchRows=[];
+function extractCandidates(text){
+const found=new Map();
+const lines=text.split(/\n+/);
+// 表格行：药名 + 分隔符 + 大类 (+ 简介)
+lines.forEach(line=>{
+const parts=line.split(/\t|,|，|\||；|;/).map(s=>s.trim()).filter(Boolean);
+if(parts.length>=2&&parts.length<=3&&line.length<36&&/^[一-鿿]{2,7}$/.test(parts[0])&&!/(强|阻断|注入|应用|作用|引起|使用|服用|治疗|用于|可以|能够|具有|导致|产生|增加|减少|降低|升高)/.test(parts[0])&&/(药|类)$/.test(parts[1])&&parts[1].length<=24){
+if(!found.has(parts[0]))found.set(parts[0],{name:parts[0],cls:parts[1],note:parts[2]||''});
+}
+});
+const clean=text.replace(/[\s，。、；：:（）()\[\]《》""'']/g,' ');
+[DRUG_RE,HEAD_RE].forEach(re=>{
+let m;re.lastIndex=0;
+while((m=re.exec(clean))!==null){
+let name=m[0];
+// 去掉误连的前缀字
+name=name.replace(/^(?:使用|服用|应用|给予|选用|首选|常用|代表药|药物|包括|如|和|与|及|或|的|了|是|为|用|治|抗)+/,'');
+if(name.length<2)continue;
+if(!found.has(name))found.set(name,{name:name,cls:guessCls(name),note:''});
+}
+});
+return [...found.values()];
+}
+function batchStatus(name){
+if(BASE.some(d=>d.name===name))return USER.hidden.includes(name)?'已删除（可恢复）':'已收录';
+if(USER.custom.some(d=>d.name===name))return '我已新增';
+if(USER.trash.some(d=>d.name===name))return '已删除（可恢复）';
+return '新药';
+}
+function showBatch(rows){
+batchRows=rows;
+const box=document.getElementById('batchList');
+if(!rows.length){box.innerHTML='<p style="color:#5b6b7c">没识别到药物。可以换一份文件，或把药名逐行粘贴到上面再解析（每行一个，可写成“药名，大类，简介”）。</p>';return}
+const nNew=rows.filter(r=>batchStatus(r.name)==='新药').length;
+box.innerHTML='<p style="margin:8px 0">识别到 <b>'+rows.length+'</b> 个，其中新药 <b>'+nNew+'</b> 个（已默认勾选）。已收录/已新增的默认不勾，避免重复；大类是按药名后缀猜的，请核对后修改。</p>'+
+rows.map((r,i)=>{const st=batchStatus(r.name);const chk=st==='新药'?'checked':'';
+return '<div style="display:flex;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid #eef1f5">'+
+'<input type="checkbox" class="bchk" data-i="'+i+'" '+chk+' style="width:20px;height:20px;flex:0 0 auto">'+
+'<input class="bname" data-i="'+i+'" value="'+esc(r.name)+'" style="flex:1.1;min-width:0;padding:8px;border:1px solid #d5dde6;border-radius:8px;font-size:15px">'+
+'<input class="bcls" data-i="'+i+'" value="'+esc(r.cls)+'" style="flex:1.4;min-width:0;padding:8px;border:1px solid #d5dde6;border-radius:8px;font-size:14px">'+
+'<span style="flex:0 0 auto;font-size:12.5px;color:'+(st==='新药'?'#1a7f37':'#b26a00')+'">'+st+'</span></div>'}).join('');
+document.getElementById('batchConfirm').style.display='block';
+}
+async function unzipTexts(buf,prefixes){
+const dv=new DataView(buf);const u8=new Uint8Array(buf);
+let eocd=-1;
+for(let i=buf.byteLength-22;i>=Math.max(0,buf.byteLength-66000);i--){if(dv.getUint32(i,true)===0x06054b50){eocd=i;break}}
+if(eocd<0)throw new Error('不是有效的 PPT/Word 文件');
+const count=dv.getUint16(eocd+10,true);let off=dv.getUint32(eocd+16,true);
+const texts=[];
+for(let n=0;n<count;n++){
+if(dv.getUint32(off,true)!==0x02014b50)break;
+const method=dv.getUint16(off+10,true);
+const csize=dv.getUint32(off+20,true);
+const nlen=dv.getUint16(off+28,true),elen=dv.getUint16(off+30,true),clen=dv.getUint16(off+32,true);
+const lho=dv.getUint32(off+42,true);
+const name=new TextDecoder().decode(u8.subarray(off+46,off+46+nlen));
+off+=46+nlen+elen+clen;
+if(!prefixes.some(p=>name.startsWith(p))||!name.endsWith('.xml'))continue;
+const lnlen=dv.getUint16(lho+26,true),lelen=dv.getUint16(lho+28,true);
+const start=lho+30+lnlen+lelen;
+const comp=u8.subarray(start,start+csize);
+let bytes;
+if(method===0){bytes=comp}
+else if(method===8){
+const ds=new DecompressionStream('deflate-raw');
+bytes=new Uint8Array(await new Response(new Blob([comp]).stream().pipeThrough(ds)).arrayBuffer());
+}else continue;
+texts.push(new TextDecoder().decode(bytes));
+}
+return texts;
+}
+function xmlToText(xmls){
+return xmls.map(x=>x.replace(/<a:p[ >]/g,'\n<a:p ').replace(/<w:p[ >]/g,'\n<w:p ')
+.replace(/<[^>]+>/g,'')
+.replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&apos;/g,"'").replace(/&amp;/g,'&'))
+.join('\n');
+}
+const batchMask=document.getElementById('batchMask');
+document.getElementById('batchBtn').onclick=()=>{batchMask.style.display='block'};
+document.getElementById('batchClose').onclick=()=>{batchMask.style.display='none'};
+batchMask.addEventListener('click',e=>{if(e.target===batchMask)batchMask.style.display='none'});
+document.getElementById('batchParse').onclick=async()=>{
+const ta=document.getElementById('batchText').value.trim();
+const f=document.getElementById('batchFile').files[0];
+try{
+let text='';
+if(f){
+const lower=f.name.toLowerCase();
+if(lower.endsWith('.pptx'))text=xmlToText(await unzipTexts(await f.arrayBuffer(),['ppt/slides/slide']));
+else if(lower.endsWith('.docx'))text=xmlToText(await unzipTexts(await f.arrayBuffer(),['word/document']));
+else text=await f.text();
+}
+if(ta)text+='\n'+ta;
+if(!text.trim()){showMsg('先选择 PPT/Word 文件，或粘贴药名列表');return}
+showBatch(extractCandidates(text));
+}catch(e){showMsg('解析失败：'+(e&&e.message?e.message:e)+'。老格式.ppt/.doc 请先另存为.pptx/.docx 再导入。')}
+};
+document.getElementById('batchConfirm').onclick=()=>{
+let added=0,skipped=0;
+document.querySelectorAll('.bchk').forEach(chk=>{
+if(!chk.checked)return;
+const i=+chk.dataset.i;
+const name=document.querySelector('.bname[data-i="'+i+'"]').value.trim();
+const cls=document.querySelector('.bcls[data-i="'+i+'"]').value.trim()||'待分类';
+if(!name)return;
+if(batchStatus(name)!=='新药'){skipped++;return}
+USER.custom.push({name:name,cls:cls,alias:'',mynote:'',note:(batchRows[i]&&batchRows[i].note)||''});
+added++;
+});
+saveUser();DATA=allData();refreshTotal();renderChips();render();
+batchMask.style.display='none';
+showMsg('批量导入完成：新增 '+added+' 个药'+(skipped?'，跳过重复/冲突 '+skipped+' 个':'')+'。新增的药之后可以逐个编辑补简介和笔记。');
+};
 renderChips();render();
 </script>
 </body>
